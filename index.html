@@ -14,11 +14,11 @@
   <body>
     <main>
       <section class="dashboard-holder">
-
         <div class="clock-weather elem hori">
           <div class="clock">
             <div class="location">
-              <i class="ri-map-pin-line"></i> <h4>Kolkata <span>| WB</span></h4>
+              <i class="ri-map-pin-line"></i>
+              <h4>Kolkata <span>| WB</span></h4>
             </div>
             <div class="time">
               <h1 class="num">
@@ -27,12 +27,13 @@
               <span class="meridian">AM</span>
             </div>
             <div class="date">
-              <h4>Fri | May 16 2025 </h4>
+              <h4>Fri | May 16 2025</h4>
             </div>
           </div>
           <div class="weather">
             <div class="degree-wrap">
-              <h3><span class="cond">cloud</span> 
+              <h3>
+                <span class="cond">cloud</span>
                 <i class="ri-cloud-fill cloud"></i>
               </h3>
               <h1 class="num"></h1>
@@ -47,6 +48,11 @@
 
         <div class="pomodoro elem" id="0">
           <h2>Pomodoro</h2>
+          <div class="pomo-timer">
+            <h1 class="num">
+              <span id="m">00</span>:<span id="s">00</span>
+            </h1>
+          </div>
           <button id="0" class="redirect">
             <h5>view</h5>
             <i class="ri-arrow-right-up-line"></i>
@@ -81,7 +87,7 @@
         </div>
 
         <div class="motivation elem hori" id="4">
-          <div class="progress">
+          <!-- <div class="progress">
             <div class="progress-bar">
               <h3>40%</h3>
             </div>
@@ -90,10 +96,11 @@
               <h4>Daily Planner : 3/4</h4>
               <h4>Goals : 3/4</h4>
             </div>
-          </div>
+          </div> -->
           <div class="quote-container">
             <h3 class="gradient-text">
-              "If you want to find the secrets of the universe, think in terms of energy, frequency, and vibration."
+              "If you want to find the secrets of the universe, think in terms
+              of energy, frequency, and vibration."
             </h3>
           </div>
           <button id="4" class="redirect">
@@ -101,7 +108,6 @@
             <i class="ri-arrow-right-up-line"></i>
           </button>
         </div>
-
       </section>
 
       <section class="pages p-pomodoro">
@@ -117,7 +123,9 @@
               <button id="long-session">longer sessions</button>
             </div>
             <div class="pomo-timer">
-              <h1 class="num"> <span id="m">00</span> : <span id="s">00</span> </h1>
+              <h1 class="num">
+                <span id="m">24</span> : <span id="s">27</span>
+              </h1>
             </div>
             <div class="pomo-btns">
               <button id="start">start</button>
@@ -133,9 +141,7 @@
           <h2><i class="ri-calendar-schedule-fill"></i> Day Planner</h2>
           <button class="close" id="1">close</button>
         </div>
-        <div class="planner-container">
-
-        </div>
+        <div class="planner-container"></div>
       </section>
 
       <section class="pages p-todo">
@@ -155,12 +161,12 @@
         </div>
       </section>
 
-       <section class="pages p-musics">
+      <section class="pages p-musics">
         <div class="heading">
           <h2>Focusing Musics</h2>
           <button class="close" id="3">close</button>
         </div>
-      </section> 
+      </section>
 
       <section class="pages p-motivation">
         <div class="heading">

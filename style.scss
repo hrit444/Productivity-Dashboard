@@ -217,6 +217,30 @@ section.dashboard-holder {
   .pomodoro {
     grid-area: pd;
     background: linear-gradient(to bottom, #162532, #666e76);
+    display: flex;
+    flex-direction: column;
+
+    h2 {
+      height: fit-content;
+      font-size: 2vw;
+      text-align: center;
+      margin: 0; // prevents extra spacing
+    }
+
+    .pomo-timer {
+      flex: 1; // fills remaining space
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      h1 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 7.5vw;
+        margin-bottom: 5vw;
+      }
+    }
 
     .redirect {
       h5 {
@@ -762,17 +786,17 @@ section.pages {
 
 .p-pomodoro {
   background-color: #455666;
-  // display: block;
   width: 100%;
+  height: 100%;
+  display: flex;
 
   .heading {
     background-color: #1c2e3e;
-    height: 6vw;
+    height: 10vh;
     width: 100%;
 
     button {
       background-color: #0f2030;
-      // color: #feefad;
     }
   }
 
@@ -787,6 +811,7 @@ section.pages {
       background-color: #617181;
       display: flex;
       flex-direction: column;
+      width: 48vw;
       padding: 2vw;
       border-radius: 30px;
 

@@ -175,6 +175,28 @@ section.dashboard-holder .clock-weather .redirect i {
 section.dashboard-holder .pomodoro {
   grid-area: pd;
   background: linear-gradient(to bottom, #162532, #666e76);
+  display: flex;
+  flex-direction: column;
+}
+section.dashboard-holder .pomodoro h2 {
+  height: -moz-fit-content;
+  height: fit-content;
+  font-size: 2vw;
+  text-align: center;
+  margin: 0;
+}
+section.dashboard-holder .pomodoro .pomo-timer {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+section.dashboard-holder .pomodoro .pomo-timer h1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 7.5vw;
+  margin-bottom: 5vw;
 }
 section.dashboard-holder .pomodoro .redirect h5 {
   color: #162432;
@@ -644,10 +666,12 @@ section.pages .heading button {
 .p-pomodoro {
   background-color: #455666;
   width: 100%;
+  height: 100%;
+  display: flex;
 }
 .p-pomodoro .heading {
   background-color: #1c2e3e;
-  height: 6vw;
+  height: 10vh;
   width: 100%;
 }
 .p-pomodoro .heading button {
@@ -664,6 +688,7 @@ section.pages .heading button {
   background-color: #617181;
   display: flex;
   flex-direction: column;
+  width: 48vw;
   padding: 2vw;
   border-radius: 30px;
 }

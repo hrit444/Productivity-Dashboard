@@ -148,7 +148,6 @@ function dayplanner() {
     hours.forEach((elem, idx) => {
       let savedData = dayPlanData[idx] || "";
 
-      // ✅ Wrap value in quotes to handle spaces
       sum += `<div class="plan">
                 <div class="bar"></div>
                 <div class="timer">${elem}</div>
@@ -174,17 +173,14 @@ function dayplanner() {
 
     planInp.forEach((elem) => {
       elem.addEventListener("input", () => {
-        // ✅ Save to localStorage
         dayPlanData[elem.id] = elem.value;
         localStorage.setItem("dayPlanData", JSON.stringify(dayPlanData));
 
-        // ✅ Update ONLY the summary section live
         renderSummary();
       });
     });
   }
 
-  // ✅ Separate function for summary so we don’t rebuild inputs every time
   function renderSummary() {
     let displaySum = "";
 
@@ -320,7 +316,7 @@ async function weather() {
       document.querySelector(".degree-wrap h1").innerHTML =
         data.minutely_15.temperature_2m[1] + "°C";
       document.querySelector(".degree-wrap .cond").innerHTML =
-        data.minutely_15.rain[1] + " %";
+        data.minutely_15.rain[1] + "%";
       document.querySelector(".details-wrap .wind").innerHTML =
         data.minutely_15.wind_speed_80m[1] + " km/h";
       document.querySelector(".details-wrap .humidity").innerHTML =
@@ -359,16 +355,97 @@ changeClockBgc();
 // });
 
 function pomodoroTimer() {
-  let defaultMode = short;
-  let shSes = document.querySelector(".pomo-var #short-session");
-  let longSes = document.querySelector(".pomo-var #long-session");
+  let defaultSession = "short";
+  let timerInterval = null;
+  let totalSec = 25 * 60;
 
-  let min = document.querySelector(".pomo-timer #m");
-  let sec = document.querySelector(".pomo-timer #s");
+  let timer = document.querySelectorAll(".pomo-timer h1");
 
-  let st = document.querySelector(".pomo-btns #start");
-  let pause = document.querySelector(".pomo-btns #pause");
-  let rst = document.querySelector(".pomo-btns #reset");
+  function updateTimer() {
+    let mins = Math.floor(totalSec / 60);
+    let secs = totalSec % 60;
+    timer.forEach(
+      (el) =>
+        (el.innerHTML = `<span id="m">${String(mins).padStart(
+          2,
+          "0"
+        )}</span> : <span id="s">${String(secs).padStart(2, "0")}</span>`)
+    );
+  }
+
+  function startTimer() {
+    if (timerInterval !== null) return;
+    timerInterval = setInterval(() => {
+      if (totalSec > 0) {
+        totalSec--;
+        updateTimer();
+      } else {
+        totalSec = 0; 
+        updateTimer();
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    }, 1000);
+  }
+
+  function pauseTimer() {
+    if (timerInterval) {
+      clearInterval(timerInterval);
+      timerInterval = null;
+    }
+  }
+
+  function resetTimer() {
+    clearInterval(timerInterval);
+    timerInterval = null;
+    totalSec = defaultSession == "short" ? 25 * 60 : 50 * 60;
+    updateTimer();
+  }
+
+  //short session
+  document
+    .querySelector(".pomo-bar #short-session")
+    .addEventListener("click", () => {
+      defaultSession = "short";
+      resetTimer();
+    });
+
+  // //long session
+  document
+    .querySelector(".pomo-bar #long-session")
+    .addEventListener("click", () => {
+      defaultSession = "long";
+      resetTimer();
+    });
+
+  document
+    .querySelector(".pomo-btns #start")
+    .addEventListener("click", startTimer);
+  document
+    .querySelector(".pomo-btns #pause")
+    .addEventListener("click", pauseTimer);
+  document
+    .querySelector(".pomo-btns #reset")
+    .addEventListener("click", resetTimer);
+
+  document.addEventListener("keydown", (e) => {
+    const pomo = document.querySelector(".p-pomodoro");
+    if (!pomo || getComputedStyle(pomo).display !== "block") return;
+
+    if (e.code === "Space") {
+      e.preventDefault();
+      if (timerInterval === null) {
+        startTimer();
+      } else {
+        pauseTimer();
+      }
+    }
+    if (e.code === "KeyR") {
+      resetTimer();
+    }
+  });
+
+  updateTimer();
 }
 
-// pomodoroTimer()
+pomodoroTimer();
