@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productivity Dashboard</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script> -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="dashboard-holder">
+
+        <div class="clock-weather elem hori">
+          <div class="clock">
+            <div class="location">
+              <i class="ri-map-pin-line"></i> <h4>Kolkata <span>| WB</span></h4>
+            </div>
+            <div class="time">
+              <h1 class="num">
+                <span class="hr">00</span> : <span class="min">00</span>
+              </h1>
+              <span class="meridian">AM</span>
+            </div>
+            <div class="date">
+              <h4>Fri | May 16 2025 </h4>
+            </div>
+          </div>
+          <div class="weather">
+            <div class="degree-wrap">
+              <h3><span class="cond">cloud</span> 
+                <i class="ri-cloud-fill cloud"></i>
+              </h3>
+              <h1 class="num"></h1>
+            </div>
+            <div class="details-wrap">
+              <h4>Precipitation: <span class="num preci">Offline</span></h4>
+              <h4>Humidity: <span class="num humidity">Offline</span></h4>
+              <h4>Wind: <span class="num wind">Offline</span></h4>
+            </div>
+          </div>
+        </div>
+
+        <div class="pomodoro elem" id="0">
+          <h2>Pomodoro</h2>
+          <button id="0" class="redirect">
+            <h5>view</h5>
+            <i class="ri-arrow-right-up-line"></i>
+          </button>
+        </div>
+
+        <div class="day-planner elem" id="1">
+          <h2>Day Planner</h2>
+          <div class="day-planer-content"></div>
+
+          <button id="2" class="redirect">
+            <h5>view</h5>
+            <i class="ri-arrow-right-up-line"></i>
+          </button>
+        </div>
+
+        <div class="todo elem" id="2">
+          <h2>To-do list</h2>
+          <div class="todo-content"></div>
+          <button id="3" class="redirect">
+            <h5>view</h5>
+            <i class="ri-arrow-right-up-line"></i>
+          </button>
+        </div>
+
+        <div class="music elem" id="3">
+          <h2>Focusing Musics</h2>
+          <button id="4" class="redirect">
+            <h5>view</h5>
+            <i class="ri-arrow-right-up-line"></i>
+          </button>
+        </div>
+
+        <div class="motivation elem hori" id="4">
+          <div class="progress">
+            <div class="progress-bar">
+              <h3>40%</h3>
+            </div>
+            <div class="task-wrap">
+              <h4>Todo : 3/4</h4>
+              <h4>Daily Planner : 3/4</h4>
+              <h4>Goals : 3/4</h4>
+            </div>
+          </div>
+          <div class="quote-container">
+            <h3 class="gradient-text">
+              "If you want to find the secrets of the universe, think in terms of energy, frequency, and vibration."
+            </h3>
+          </div>
+          <button id="4" class="redirect">
+            <h5>view</h5>
+            <i class="ri-arrow-right-up-line"></i>
+          </button>
+        </div>
+
+      </section>
+
+      <section class="pages p-pomodoro">
+        <div class="heading">
+          <h2>Study with me</h2>
+          <button class="close" id="0">close</button>
+        </div>
+
+        <div class="pomodoro-container">
+          <div class="pomo-clock-container">
+            <div class="pomo-bar">
+              <button id="short-session">shorter sessions</button>
+              <button id="long-session">longer sessions</button>
+            </div>
+            <div class="pomo-timer">
+              <h1 class="num"> <span id="m">00</span> : <span id="s">00</span> </h1>
+            </div>
+            <div class="pomo-btns">
+              <button id="start">start</button>
+              <button id="pause">pause</button>
+              <button id="reset">reset</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="pages p-day-planner">
+        <div class="heading">
+          <h2><i class="ri-calendar-schedule-fill"></i> Day Planner</h2>
+          <button class="close" id="1">close</button>
+        </div>
+        <div class="planner-container">
+
+        </div>
+      </section>
+
+      <section class="pages p-todo">
+        <div class="heading">
+          <h2><i class="ri-todo-line"></i> Your Customised Task List</h2>
+          <button class="close" id="2">close</button>
+        </div>
+        <div class="todo-container">
+          <div class="add-task">
+            <form>
+              <input type="text" placeholder="Enter task" />
+              <textarea name="" id="" placeholder="Enter details"></textarea>
+              <button>Submit</button>
+            </form>
+          </div>
+          <div class="show-tasks"></div>
+        </div>
+      </section>
+
+       <section class="pages p-musics">
+        <div class="heading">
+          <h2>Focusing Musics</h2>
+          <button class="close" id="3">close</button>
+        </div>
+      </section> 
+
+      <section class="pages p-motivation">
+        <div class="heading">
+          <h2>Motivation</h2>
+          <button class="close" id="4">close</button>
+        </div>
+        <div class="moti-content">
+          <svg
+            class="quote-icon-1"
+            viewBox="0 0 256 256"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor"
+          >
+            <g fill="#ffefad">
+              <g transform="scale(5.12)">
+                <path
+                  d="M2,9v20h11v2c0,3.85938 -2.24219,7 -5,7h-1v7h1c7.71875,0 14,-6.28125 14,-14v-22zM28,9v20h11v2c0,3.85938 -2.24219,7 -5,7h-1v7h1c7.71875,0 14,-6.28125 14,-14v-22z"
+                />
+              </g>
+            </g>
+          </svg>
+          <h1 class="moti-quote">
+            If you want to find the secrets of the universe, think in terms of
+            energy, frequency and vibration.
+          </h1>
+          <h4 class="author">Nikola Tesla</h4>
+          <svg
+            class="quote-icon-2"
+            viewBox="0 0 256 256"
+            xmlns="http://www.w3.org/2000/svg"
+            fill="currentColor"
+          >
+            <g fill="#ffd739">
+              <g transform="scale(5.12)">
+                <path
+                  d="M2,9v20h11v2c0,3.85938 -2.24219,7 -5,7h-1v7h1c7.71875,0 14,-6.28125 14,-14v-22zM28,9v20h11v2c0,3.85938 -2.24219,7 -5,7h-1v7h1c7.71875,0 14,-6.28125 14,-14v-22z"
+                />
+              </g>
+            </g>
+          </svg>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
