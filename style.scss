@@ -51,6 +51,7 @@ section.dashboard-holder {
   background: linear-gradient(135deg, #ffc09b, #eb8caa, #dcb7ff);
   display: grid;
   position: absolute;
+  overflow: hidden;
   padding: 2vw;
   gap: 1.3vw;
   grid-template-areas:
@@ -103,7 +104,7 @@ section.dashboard-holder {
 
   .clock-weather {
     grid-area: c;
-    background-image: url(./profile.jpg);
+    background-image: url("https://images.unsplash.com/photo-1617634795446-b58c985ec639?q=80&w=1036&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -332,6 +333,7 @@ section.dashboard-holder {
 
   .todo {
     grid-area: t;
+    height: 51vh;
     background: linear-gradient(to bottom, #2357ff, #a0d1eb);
 
     h2 {
@@ -389,6 +391,8 @@ section.dashboard-holder {
   .music {
     grid-area: g;
     background: linear-gradient(to bottom, #ff5058, #fc8f94);
+    height: 51vh;
+
 
     h2 {
       text-align: center;
@@ -411,6 +415,8 @@ section.dashboard-holder {
   .motivation {
     grid-area: m;
     background: linear-gradient(to right, #ffb404, #f8dd70);
+    height: 30vh;
+
     display: flex;
     justify-content: space-between;
     align-items: center;

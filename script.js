@@ -240,7 +240,7 @@ function motivationalQuote() {
   }, 5 * 60 * 1000);
 }
 
-motivationalQuote();
+// motivationalQuote();
 
 function clockDateTime() {
   function time() {
