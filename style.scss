@@ -38,6 +38,7 @@ body {
 main {
   height: 100%;
   width: 100%;
+  padding-top: 0.1px;
 }
 
 .num {
@@ -160,7 +161,7 @@ section.dashboard-holder {
         }
       }
 
-      .date {
+      #date {
         h4 {
           font-size: 1.3vw;
           line-height: 1vw;
@@ -333,7 +334,7 @@ section.dashboard-holder {
 
   .todo {
     grid-area: t;
-    height: 51vh;
+    min-height: 29vw;
     background: linear-gradient(to bottom, #2357ff, #a0d1eb);
 
     h2 {
@@ -393,7 +394,6 @@ section.dashboard-holder {
     background: linear-gradient(to bottom, #ff5058, #fc8f94);
     height: 51vh;
 
-
     h2 {
       text-align: center;
       font-size: 2vw;
@@ -415,45 +415,12 @@ section.dashboard-holder {
   .motivation {
     grid-area: m;
     background: linear-gradient(to right, #ffb404, #f8dd70);
-    height: 30vh;
+    min-height: 23vw;
 
     display: flex;
     justify-content: space-between;
     align-items: center;
     min-height: 18vw;
-
-    .progress {
-      height: 100%;
-      width: 40%;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      align-items: baseline;
-      padding: 1vw 0;
-      padding-left: 1.5vw;
-      gap: 2vw;
-
-      .progress-bar {
-        height: 6.5vw;
-        width: 6.5vw;
-        // background-color: red;
-        border-radius: 50%;
-        border: 5px solid orange;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-
-        h3 {
-          font-size: 1.85vw;
-        }
-      }
-
-      .task-wrap {
-        h4 {
-          font-size: 1.25vw;
-        }
-      }
-    }
 
     .quote-container {
       height: 100%;
@@ -487,10 +454,14 @@ section.pages {
   display: none;
   // display: block;
   position: absolute;
+  padding-top: 5vw;
 
   .heading {
+    position: fixed;
+    top: 0;
+    left: 0;
     width: 100%;
-    height: 6vw;
+    height: 5vw;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -636,6 +607,9 @@ section.pages {
           border-radius: 50%;
           border: none;
           padding: 0.3vw;
+          display: flex;
+          align-items: center;
+          justify-content: center;
 
           i {
             font-size: 1.5vw;
@@ -649,7 +623,7 @@ section.pages {
 .p-day-planner {
   display: block;
   background-color: #3f515f;
-  overflow: hidden;
+  overflow-y: scroll;
 
   .heading {
     background-color: #b37857;
@@ -661,7 +635,7 @@ section.pages {
 
   .planner-container {
     width: 100%;
-    height: 90vh;
+    height: 100%;
     padding: 2vw;
     display: flex;
     background-color: #fed7c4;
@@ -838,6 +812,11 @@ section.pages {
           padding: 0.6vw 4.5vw;
           border-radius: 50px;
         }
+
+        h4 {
+          font-size: 2vw;
+          font-weight: 400;
+        }
       }
 
       .pomo-timer {
@@ -872,6 +851,545 @@ section.pages {
           font-weight: 100;
           padding: 0.6vw 4vw;
           border-radius: 50px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  section.dashboard-holder {
+    height: 100%;
+    width: 100%;
+    overflow-y: scroll;
+    display: flex;
+    flex-direction: column;
+    padding: 4vw;
+    gap: 4vw;
+
+    .elem {
+      border-radius: 10px;
+      position: relative;
+      padding: 1.5vw;
+      width: 100%;
+
+      .redirect {
+        bottom: 5%;
+        right: 5%;
+        display: flex;
+        border: none;
+        padding: 0.4vw 1vw;
+        border-radius: 10px;
+        align-items: center;
+        justify-content: space-between;
+
+        h5 {
+          display: none;
+        }
+
+        i {
+          font-size: 8vw;
+        }
+      }
+    }
+
+    .hori {
+      width: 100vw;
+
+      .redirect {
+        bottom: 5%;
+        right: 1.5%;
+      }
+    }
+
+    .clock-weather {
+      display: flex;
+      justify-content: space-between;
+      padding: 8vw 6vw;
+      min-height: 80vw;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+
+      .clock {
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 2vw;
+
+        .location {
+          font-size: 5vw;
+          gap: 0.3vw;
+
+          i {
+            font-size: 5vw;
+          }
+
+          h4 {
+            span {
+              font-size: 4vw;
+              text-transform: uppercase;
+            }
+          }
+        }
+
+        .time {
+          h1 {
+            font-size: 16vw;
+            margin-top: 15vw;
+          }
+
+          .meridian {
+            font-size: 4vw;
+            font-weight: 600;
+          }
+        }
+
+        #date {
+          h4 {
+            font-size: 3.5vw;
+            line-height: 2;
+            font-weight: 600;
+          }
+        }
+      }
+
+      .weather {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+
+        .degree-wrap {
+          width: fit-content;
+
+          h3 {
+            gap: 1vw;
+            font-size: 5vw;
+          }
+
+          h1 {
+            font-size: 5.5vw;
+
+            i {
+              font-size: 3vw;
+            }
+          }
+        }
+
+        .details-wrap {
+          margin-top: 3vw;
+
+          h4 {
+            font-size: 4vw;
+          }
+          .num {
+            line-height: 1.3;
+          }
+        }
+      }
+    }
+
+    .pomodoro {
+      padding: 6vw;
+
+      h2 {
+        font-size: 7vw;
+        text-transform: uppercase;
+      }
+
+      .pomo-timer {
+        h1 {
+          margin: 10vw;
+          font-size: 25vw;
+        }
+      }
+
+      .redirect {
+        h5 {
+          color: #162432;
+        }
+
+        i {
+          color: #162432;
+        }
+      }
+    }
+
+    .day-planner {
+      min-height: 100vw;
+      padding: 6vw;
+      padding-bottom: 10vw;
+
+      h2 {
+        font-size: 8vw;
+        text-transform: uppercase;
+        font-weight: 600;
+        margin-bottom: 4vw;
+      }
+
+      .day-planer-content {
+        padding: 1vw;
+        gap: 3vw;
+        overflow: scroll;
+
+        .plans {
+          height: fit-content;
+          padding: 3vw;
+          border-radius: 10px;
+          gap: 3vw;
+
+          .bar {
+            width: 1vw;
+          }
+
+          .content {
+            .timer {
+              display: flex;
+              align-items: center;
+              gap: 0.3vw;
+              font-size: 5.2vw;
+              font-weight: 600;
+              margin-bottom: 1.5vw;
+
+              h5 {
+                font-weight: 400;
+              }
+            }
+
+            h4 {
+              font-size: 5.6vw;
+              font-weight: 400;
+            }
+          }
+        }
+      }
+
+      .redirect {
+        h5 {
+          color: #cc865e;
+        }
+
+        i {
+          color: #cc865e;
+        }
+      }
+    }
+
+    .todo {
+      min-height: 100vw;
+      padding: 6vw;
+      padding-bottom: 10vw;
+
+      h2 {
+        font-size: 8vw;
+        font-weight: 600;
+        text-transform: uppercase;
+        margin-bottom: 4vw;
+      }
+
+      .todo-content {
+        gap: 3vw;
+        overflow: scroll;
+
+        .task-list {
+          gap: 3vw;
+          color: #fff;
+          background-color: #96aefa;
+          border-radius: 10px;
+          padding: 2vw 4vw;
+
+          .complete {
+            height: 4vw;
+            width: 4vw;
+          }
+
+          h4 {
+            font-size: 5.6vw;
+            font-weight: 400;
+          }
+        }
+      }
+
+      .redirect {
+        h5 {
+          color: #5386f6;
+        }
+
+        i {
+          color: #5386f6;
+        }
+      }
+    }
+
+    .music {
+      min-height: 100vw;
+      padding: 6vw;
+      padding-bottom: 10vw;
+
+      h2 {
+        font-size: 8vw;
+        font-weight: 600;
+        text-transform: uppercase;
+        margin-bottom: 4vw;
+      }
+
+      .redirect {
+        h5 {
+          color: #fb8187;
+        }
+
+        i {
+          color: #fb8187;
+        }
+      }
+    }
+
+    .motivation {
+      min-height: 100vw;
+      width: 100%;
+      padding: 6vw;
+
+      .quote-container {
+        height: 100%;
+        width: 100%;
+
+        .gradient-text {
+          font-size: 6.7vw;
+        }
+      }
+
+      .redirect {
+        h5 {
+          color: #ffb404;
+        }
+
+        i {
+          color: #ffb404;
+        }
+      }
+    }
+  }
+
+  section.pages {
+    padding-top: 12vw;
+
+    .heading {
+      width: 100%;
+      height: 12vw;
+      padding: 2vw 5vw;
+
+      h2 {
+        font-size: 6vw;
+        font-weight: 400;
+      }
+
+      button {
+        width: fit-content;
+        font-size: 3.5vw;
+        padding: 1.5vw 3.5vw;
+      }
+    }
+  }
+
+  .p-todo {
+    width: 100%;
+
+    .todo-container {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      padding: 5vw;
+      gap: 5vw;
+
+      .add-task {
+        background-color: #7696fe;
+        width: 100%;
+        height: 38%;
+        border-radius: 10px;
+        margin-top: 2vw;
+
+        form {
+          padding: 3vw;
+
+          input {
+            font-size: 5vw;
+            padding: 2vw 3vw;
+            border-radius: 10px;
+          }
+
+          textarea {
+            font-size: 5vw;
+            padding: 3vw;
+            border-radius: 10px;
+            height: 55%;
+          }
+
+          button {
+            width: 100%;
+            border: none;
+            background-color: #2357ff;
+            color: white;
+            font-size: 4vw;
+            padding: 2vw 3vw;
+            border-radius: 10px;
+          }
+        }
+      }
+
+      .show-tasks {
+        width: 100%;
+        height: 55%;
+        border-radius: 10px;
+        padding: 3vw;
+        gap: 2vw;
+        overflow-y: scroll;
+
+        .task {
+          border-radius: 10px;
+          padding: 2vw 3vw;
+          gap: 3vw;
+
+          .complete {
+            height: 4.5vw;
+            width: 4.5vw;
+            border-radius: 50%;
+          }
+
+          h4 {
+            font-size: 5vw;
+          }
+
+          .delete {
+            padding: 0.8vw;
+
+            i {
+              font-size: 5vw;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .p-day-planner {
+    overflow-y: scroll;
+
+    .planner-container {
+      padding: 3vw 5vw;
+      flex-direction: column;
+      flex-wrap: nowrap;
+      gap: 3vw;
+      overflow-y: scroll;
+
+      .plan {
+        height: 15vw;
+        width: 100%;
+        gap: 1.5vw;
+        padding: 2vw 3vw;
+        padding-right: 5vw;
+
+        .timer {
+          margin: 0 1vw;
+
+          h5 {
+            font-size: 2.8vw;
+          }
+        }
+
+        input {
+          font-size: 5vw;
+          padding: 2vw;
+        }
+      }
+    }
+  }
+
+  .p-motivation {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+
+    .moti-content {
+      height: 55vw;
+      width: 80vw;
+      gap: 4vw;
+
+      h1 {
+        font-size: 6.8vw;
+        width: 100%;
+        font-weight: 900;
+        margin-top: 5vw;
+      }
+
+      h4 {
+        font-size: 4.5vw;
+        font-weight: 400;
+      }
+
+      .quote-icon-1 {
+        height: 15vw;
+        top: -23%;
+      }
+
+      .quote-icon-2 {
+        height: 80vw;
+        bottom: -70%;
+        right: -20%;
+      }
+    }
+  }
+
+  .p-pomodoro {
+    .pomodoro-container {
+      height: 80vh;
+      padding: 0 5vw;
+
+      .pomo-clock-container {
+        width: 100%;
+        height: 70vw;
+        padding: 3vw;
+        border-radius: 10px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+
+        .pomo-bar {
+          padding: 1.5vw;
+          border-radius: 10px;
+
+          button {
+            font-size: 4vw;
+            padding: 1vw 8vw;
+            border-radius: 8px;
+          }
+
+          h4 {
+            font-size: 4.5vw;
+            font-weight: 400;
+          }
+        }
+
+        .pomo-timer {
+          h1 {
+            font-size: 25vw;
+            
+            span {
+              font-size: 32vw;
+              font-weight: 600;
+            }
+          }
+        }
+
+        .pomo-btns {
+          padding: 1.5vw;
+          border-radius: 10px;
+
+          button {
+            font-size: 4vw;
+            padding: 1vw 5vw;
+            border-radius: 8px;
+          }
         }
       }
     }

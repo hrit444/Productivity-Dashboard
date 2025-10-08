@@ -240,67 +240,32 @@ function motivationalQuote() {
   }, 5 * 60 * 1000);
 }
 
-// motivationalQuote();
+motivationalQuote();
 
 function clockDateTime() {
-  function time() {
+  function updateClock() {
     const dt = new Date();
 
     let hours = dt.getHours();
     let minutes = dt.getMinutes();
 
-    let hr,
-      min,
-      mer = 0;
+    let meridian = hours >= 12 ? "PM" : "AM";
+    hours = hours % 12 || 12;
 
-    if (hours > 12) {
-      hr = String(hours - 12).padStart("2", "0");
-      min = String(minutes).padStart("2", "0");
-      mer = "PM";
-    } else {
-      hr = String(hours).padStart("2", "0");
-      min = String(minutes).padStart("2", "0");
-      mer = "AM";
-    }
+    document.querySelector(".clock .time .hr").textContent = String(hours).padStart(2, "0");
+    document.querySelector(".clock .time .min").textContent = String(minutes).padStart(2, "0");
+    document.querySelector(".clock .time .meridian").textContent = meridian;
 
-    document.querySelector(".clock .time .hr").innerHTML = hr;
-    document.querySelector(".clock .time .min").innerHTML = min;
-    document.querySelector(".clock .time .meridian").innerHTML = mer;
-  }
-
-  function date() {
-    const dt = new Date();
-
+    // Date
     const days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-    const months = [
-      "Jan",
-      "Feb",
-      "Mar",
-      "Apr",
-      "May",
-      "Jun",
-      "Jul",
-      "Aug",
-      "Sep",
-      "Oct",
-      "Nov",
-      "Dec",
-    ];
+    const months = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+    const formattedDate = `${days[dt.getDay()]} | ${months[dt.getMonth()]} ${dt.getDate()} ${dt.getFullYear()}`;
 
-    let day = days[dt.getDay()];
-    let month = months[dt.getMonth()];
-    let date = dt.getDate();
-    let year = dt.getFullYear();
-
-    document.querySelector(
-      ".date"
-    ).innerHTML = `${day} | ${month} ${date} ${year}`;
+    document.querySelector("#date").textContent = formattedDate;
   }
 
-  setInterval(() => {
-    time();
-    date();
-  }, 1000);
+  updateClock();
+  setInterval(updateClock, 1000);
 }
 
 clockDateTime();
