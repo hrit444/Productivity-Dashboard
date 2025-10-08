@@ -1134,6 +1134,7 @@ section.pages .heading button {
     font-size: 4vw;
     padding: 1vw 8vw;
     border-radius: 8px;
+    font-weight: 400;
   }
   .p-pomodoro .pomodoro-container .pomo-clock-container .pomo-bar h4 {
     font-size: 4.5vw;
@@ -1154,5 +1155,6 @@ section.pages .heading button {
     font-size: 4vw;
     padding: 1vw 5vw;
     border-radius: 8px;
+    font-weight: 400;
   }
 }/*# sourceMappingURL=style.css.map */
