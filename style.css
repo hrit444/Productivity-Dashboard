@@ -268,9 +268,10 @@ main {
 .dashboard-holder .day-planner .day-planer-content .plans .content .timer .straight {
   height: 1.5px;
   width: 0.5vw;
-  background-color: #fff;
+  background-color: #cc865e;
 }
 .dashboard-holder .day-planner .day-planer-content .plans .content .timer h5 {
+  color: #cc865e;
   font-weight: 400;
 }
 .dashboard-holder .day-planner .day-planer-content .plans .content h4 {
@@ -1152,5 +1153,546 @@ section.pages .heading button {
     padding: 1vw 5vw;
     border-radius: 8px;
     font-weight: 400;
+  }
+}
+@media (min-width: 1280px) {
+  .dashboard-holder {
+    padding: 1.5vw;
+    gap: 1.5vw;
+  }
+  .dashboard-holder .elem {
+    padding: 1.5vw;
+    width: 23vw;
+    max-height: 50vh;
+  }
+  .dashboard-holder .elem .redirect {
+    position: absolute;
+    bottom: 5%;
+    right: 5%;
+    display: flex;
+    border: none;
+    padding: 0.4vw 1vw;
+    border-radius: 10px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .dashboard-holder .elem .redirect h5 {
+    font-size: 1.3vw;
+    color: #5386f6;
+    font-weight: 400;
+  }
+  .dashboard-holder .elem .redirect i {
+    font-size: 1.5vw;
+    padding: 0;
+    font-weight: 400;
+    color: #5386f6;
+  }
+  .dashboard-holder .top-elem {
+    height: 48%;
+    gap: 1.5vw;
+  }
+  .dashboard-holder .top-elem .top-bt-elem {
+    gap: 1.5vw;
+  }
+  .dashboard-holder .bottom-elem {
+    height: 48%;
+    gap: 1.5vw;
+  }
+  .dashboard-holder .hori {
+    width: 48vw;
+  }
+  .dashboard-holder .hori .redirect {
+    bottom: 5%;
+    right: 1.5%;
+  }
+  .dashboard-holder .clock-weather {
+    gap: 13vw;
+    padding: 2vw 3vw;
+  }
+  .dashboard-holder .clock-weather .clock {
+    gap: 2vw;
+  }
+  .dashboard-holder .clock-weather .clock .location {
+    font-size: 1.3vw;
+    gap: 0.2vw;
+  }
+  .dashboard-holder .clock-weather .clock .location i {
+    font-size: 1.3vw;
+  }
+  .dashboard-holder .clock-weather .clock .location h4 {
+    font-size: 1vw;
+  }
+  .dashboard-holder .clock-weather .clock .location h4 span {
+    font-size: 0.9vw;
+  }
+  .dashboard-holder .clock-weather .clock .time h1 {
+    font-size: 7vw;
+    margin-top: 7.55vw;
+  }
+  .dashboard-holder .clock-weather .clock .time .meridian {
+    font-size: 2.1vw;
+  }
+  .dashboard-holder .clock-weather .clock #date {
+    font-size: 1.15vw;
+  }
+  .dashboard-holder .clock-weather .weather .degree-wrap h3 {
+    font-size: 1.2vw;
+    gap: 0.3vw;
+  }
+  .dashboard-holder .clock-weather .weather .degree-wrap h3 .cloud {
+    color: white;
+  }
+  .dashboard-holder .clock-weather .weather .degree-wrap h1 {
+    font-size: 2.5vw;
+  }
+  .dashboard-holder .clock-weather .weather .degree-wrap h1 i {
+    font-size: 1.3vw;
+  }
+  .dashboard-holder .clock-weather .weather .details-wrap .num {
+    line-height: 1;
+  }
+  .dashboard-holder .clock-weather .weather .details-wrap h4 {
+    font-size: 1vw;
+  }
+  .dashboard-holder .pomodoro h2 {
+    font-size: 1.6vw;
+    margin-bottom: 1vw;
+  }
+  .dashboard-holder .pomodoro .pomo-timer h1 {
+    font-size: 6vw;
+    margin-bottom: 2vw;
+  }
+  .dashboard-holder .pomodoro .redirect h5 {
+    color: #162432;
+  }
+  .dashboard-holder .pomodoro .redirect i {
+    color: #162432;
+  }
+  .dashboard-holder .day-planner h2 {
+    font-size: 1.6vw;
+    margin-bottom: 1vw;
+  }
+  .dashboard-holder .day-planner .day-planer-content {
+    padding: 0.5vw;
+    gap: 1vw;
+  }
+  .dashboard-holder .day-planner .day-planer-content .plans {
+    gap: 1.1vw;
+  }
+  .dashboard-holder .day-planner .day-planer-content .plans .bar {
+    width: 0.5vw;
+  }
+  .dashboard-holder .day-planner .day-planer-content .plans .content .timer h5 {
+    font-size: 1.1vw;
+  }
+  .dashboard-holder .day-planner .day-planer-content .plans .content h4 {
+    font-size: 1.5vw;
+  }
+  .dashboard-holder .day-planner .redirect h5 {
+    color: #cc865e;
+  }
+  .dashboard-holder .day-planner .redirect i {
+    color: #cc865e;
+  }
+  .dashboard-holder .todo h2 {
+    font-size: 1.6vw;
+    margin-bottom: 1vw;
+  }
+  .dashboard-holder .todo .todo-content {
+    padding: 0.5vw;
+    gap: 0.7vw;
+  }
+  .dashboard-holder .todo .todo-content .task-list {
+    padding: 0.8vw;
+  }
+  .dashboard-holder .todo .todo-content .task-list h4 {
+    font-size: 1.1vw;
+  }
+  .dashboard-holder .todo .redirect h5 {
+    color: #5386f6;
+  }
+  .dashboard-holder .todo .redirect i {
+    color: #5386f6;
+  }
+  .dashboard-holder .motivation {
+    width: 75%;
+  }
+  .dashboard-holder .motivation .quote-container {
+    height: 100%;
+    width: 85%;
+  }
+  .dashboard-holder .motivation .quote-container .gradient-text {
+    font-size: 2.2vw;
+  }
+  .dashboard-holder .motivation .redirect h5 {
+    color: #ffb404;
+  }
+  .dashboard-holder .motivation .redirect i {
+    color: #ffb404;
+  }
+  section.pages {
+    height: 100%;
+    width: 100%;
+    display: none;
+    position: absolute;
+    padding-top: 5vw;
+  }
+  section.pages .heading {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5vw;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5vw 2vw;
+  }
+  section.pages .heading h2 {
+    font-size: 2.3vw;
+    font-weight: 400;
+  }
+  section.pages .heading button {
+    width: -moz-fit-content;
+    width: fit-content;
+    font-size: 1.3vw;
+    font-family: light;
+    padding: 0.7vw 2vw;
+    border-radius: 50px;
+    border: none;
+  }
+  .p-todo {
+    background-color: #4c77fe;
+    width: 100%;
+  }
+  .p-todo .heading {
+    background-color: #2357ff;
+    height: 6vw;
+    width: 100%;
+  }
+  .p-todo .heading button {
+    background-color: #0230cb;
+  }
+  .p-todo .todo-container {
+    width: 100%;
+    height: calc(100% - 6vw);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3vw;
+    padding: 2vw;
+  }
+  .p-todo .todo-container .add-task {
+    background-color: #7696fe;
+    width: 35%;
+    height: 100%;
+    border-radius: 20px;
+  }
+  .p-todo .todo-container .add-task form {
+    padding: 3vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    justify-content: space-between;
+  }
+  .p-todo .todo-container .add-task form input {
+    width: 100%;
+    border: none;
+    background-color: #97aefa;
+    color: white;
+    font-size: 1.7vw;
+    outline: none;
+    padding: 1vw 2vw;
+    border-radius: 20px;
+  }
+  .p-todo .todo-container .add-task form input::-moz-placeholder {
+    color: white;
+  }
+  .p-todo .todo-container .add-task form input::placeholder {
+    color: white;
+  }
+  .p-todo .todo-container .add-task form textarea {
+    width: 100%;
+    border: none;
+    background-color: #97aefa;
+    color: white;
+    font-size: 1.7vw;
+    outline: none;
+    padding: 1vw 2vw;
+    border-radius: 20px;
+    height: 75%;
+  }
+  .p-todo .todo-container .add-task form textarea::-moz-placeholder {
+    color: white;
+  }
+  .p-todo .todo-container .add-task form textarea::placeholder {
+    color: white;
+  }
+  .p-todo .todo-container .add-task form button {
+    width: 100%;
+    border: none;
+    background-color: #2357ff;
+    color: white;
+    font-size: 1.7vw;
+    outline: none;
+    padding: 0.5vw 1vw;
+    border-radius: 50px;
+  }
+  .p-todo .todo-container .show-tasks {
+    background-color: #7696fe;
+    width: 65%;
+    height: 100%;
+    border-radius: 20px;
+    padding: 3vw;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5vw;
+    overflow: auto;
+  }
+  .p-todo .todo-container .show-tasks .task {
+    width: 100%;
+    color: #fff;
+    background-color: #96aefa;
+    border-radius: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vw 2vw;
+    gap: 0.8vw;
+    transition: 0.1s linear;
+  }
+  .p-todo .todo-container .show-tasks .task .complete {
+    height: 1.5vw;
+    width: 1.5vw;
+    border-radius: 50%;
+    background-color: transparent;
+    border: 2px solid #fff;
+  }
+  .p-todo .todo-container .show-tasks .task h4 {
+    font-size: 1.6vw;
+    font-weight: 400;
+    width: 100%;
+    color: white;
+  }
+  .p-todo .todo-container .show-tasks .task .delete {
+    background-color: #7596fe;
+    border-radius: 50%;
+    border: none;
+    padding: 0.3vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .p-todo .todo-container .show-tasks .task .delete i {
+    font-size: 1.5vw;
+  }
+  .p-day-planner {
+    display: block;
+    background-color: #3f515f;
+    overflow-y: scroll;
+  }
+  .p-day-planner .heading {
+    background-color: #b37857;
+  }
+  .p-day-planner .heading button {
+    background-color: #935634;
+  }
+  .p-day-planner .planner-container {
+    width: 100%;
+    height: 100%;
+    padding: 2vw;
+    display: flex;
+    background-color: #fed7c4;
+    flex-wrap: wrap;
+    gap: 1.5vw;
+    overflow: auto;
+    justify-content: flex-start;
+  }
+  .p-day-planner .planner-container .plan {
+    height: 6vw;
+    width: 49%;
+    background-color: #d8a589;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1.5vw;
+    border-radius: 10px;
+    padding: 1vw 1.5vw;
+  }
+  .p-day-planner .planner-container .plan .bar {
+    height: 100%;
+    width: 5px;
+    border-radius: 50px;
+    background-color: #935634;
+  }
+  .p-day-planner .planner-container .plan .timer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .p-day-planner .planner-container .plan .timer h5 {
+    font-family: Gilroy;
+    font-size: 1vw;
+  }
+  .p-day-planner .planner-container .plan .timer .straight {
+    display: none;
+  }
+  .p-day-planner .planner-container .plan input {
+    width: 100%;
+    height: -moz-fit-content;
+    height: fit-content;
+    font-size: 1.5vw;
+    padding: 0.5vw;
+    background-color: #ffece1;
+    border: none;
+    outline: none;
+    border-radius: 10px;
+    font-weight: 400;
+    color: #b27856;
+  }
+  .p-day-planner .planner-container .plan input::-moz-placeholder {
+    color: #b27856;
+  }
+  .p-day-planner .planner-container .plan input::placeholder {
+    color: #b27856;
+  }
+  .p-motivation {
+    width: 100%;
+    background-color: #ffcb03;
+    position: relative;
+    overflow: hidden;
+  }
+  .p-motivation .heading {
+    background-color: #ffb404;
+    height: 6vw;
+    width: 100%;
+  }
+  .p-motivation .heading h2 {
+    color: #feefad;
+  }
+  .p-motivation .heading button {
+    background-color: #ff9008;
+    color: #feefad;
+  }
+  .p-motivation .moti-content {
+    height: 35vw;
+    width: 60vw;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    flex-direction: column;
+    gap: 3vw;
+  }
+  .p-motivation .moti-content h1 {
+    font-size: 3.5vw;
+    font-family: sans-serif;
+    color: black;
+    width: 68%;
+    font-weight: 900;
+    margin-top: 10vw;
+  }
+  .p-motivation .moti-content h4 {
+    font-size: 1.5vw;
+    font-family: sans-serif;
+    font-weight: 500;
+    color: rgb(83, 83, 83);
+  }
+  .p-motivation .moti-content .quote-icon-1 {
+    position: absolute;
+    height: 7vw;
+    rotate: 180deg;
+    top: 0%;
+    left: 0%;
+    z-index: 1;
+  }
+  .p-motivation .moti-content .quote-icon-2 {
+    position: absolute;
+    height: 45vw;
+    bottom: -40%;
+    right: 0;
+    z-index: -2;
+  }
+  .p-pomodoro {
+    background-color: #455666;
+    width: 100%;
+    height: 100%;
+    display: flex;
+  }
+  .p-pomodoro .heading {
+    background-color: #1c2e3e;
+    height: 10vh;
+    width: 100%;
+  }
+  .p-pomodoro .heading button {
+    background-color: #0f2030;
+  }
+  .p-pomodoro .pomodoro-container {
+    background-color: #455666;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+  }
+  .p-pomodoro .pomodoro-container .pomo-clock-container {
+    background-color: #617181;
+    display: flex;
+    flex-direction: column;
+    width: 48vw;
+    padding: 2vw;
+    border-radius: 30px;
+  }
+  .p-pomodoro .pomodoro-container .pomo-clock-container .pomo-bar {
+    width: 100%;
+    background-color: #4f5c69;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5vw;
+    border-radius: 50px;
+  }
+  .p-pomodoro .pomodoro-container .pomo-clock-container .pomo-bar button {
+    font-size: 1.5vw;
+    border: none;
+    background-color: #303d49;
+    font-weight: 100;
+    padding: 0.6vw 4.5vw;
+    border-radius: 50px;
+  }
+  .p-pomodoro .pomodoro-container .pomo-clock-container .pomo-bar h4 {
+    font-size: 2vw;
+    font-weight: 400;
+  }
+  .p-pomodoro .pomodoro-container .pomo-clock-container .pomo-timer {
+    height: -moz-fit-content;
+    height: fit-content;
+  }
+  .p-pomodoro .pomodoro-container .pomo-clock-container .pomo-timer h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 15vw;
+  }
+  .p-pomodoro .pomodoro-container .pomo-clock-container .pomo-timer h1 span {
+    font-size: 17vw;
+    font-weight: 100;
+  }
+  .p-pomodoro .pomodoro-container .pomo-clock-container .pomo-btns {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #4f5c69;
+    padding: 0.5vw;
+    border-radius: 50px;
+  }
+  .p-pomodoro .pomodoro-container .pomo-clock-container .pomo-btns button {
+    font-size: 1.5vw;
+    border: none;
+    background-color: #303d49;
+    font-weight: 100;
+    padding: 0.6vw 4vw;
+    border-radius: 50px;
   }
 }/*# sourceMappingURL=style.css.map */
