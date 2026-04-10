@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -14,90 +14,87 @@
   <body>
     <main>
       <section class="dashboard-holder">
-        <div class="clock-weather elem hori">
-          <div class="clock">
-            <div class="location">
-              <i class="ri-map-pin-line"></i>
-              <h4>Kolkata <span>| WB</span></h4>
+        <div class="top-elem">
+          <div class="clock-weather elem hori">
+            <div class="clock">
+              <div class="location">
+                <i class="ri-map-pin-line"></i>
+                <h4>Kolkata <span>| WB</span></h4>
+              </div>
+              <div class="time">
+                <h1 class="num">
+                  <span class="hr">00</span> : <span class="min">00</span>
+                </h1>
+                <span class="meridian">AM</span>
+              </div>
+              <div id="date">
+                <h4>Fri | May 16 2025</h4>
+              </div>
             </div>
-            <div class="time">
-              <h1 class="num">
-                <span class="hr">00</span> : <span class="min">00</span>
-              </h1>
-              <span class="meridian">AM</span>
-            </div>
-            <div id="date">
-              <h4>Fri | May 16 2025</h4>
+            <div class="weather">
+              <div class="degree-wrap">
+                <h3>
+                  <span class="cond">cloud</span>
+                  <i class="ri-cloud-fill cloud"></i>
+                </h3>
+                <h1 class="num"></h1>
+              </div>
+              <div class="details-wrap">
+                <h4>Precipitation: <span class="num preci">Offline</span></h4>
+                <h4>Humidity: <span class="num humidity">Offline</span></h4>
+                <h4>Wind: <span class="num wind">Offline</span></h4>
+              </div>
             </div>
           </div>
-          <div class="weather">
-            <div class="degree-wrap">
-              <h3>
-                <span class="cond">cloud</span>
-                <i class="ri-cloud-fill cloud"></i>
+
+          <div class="top-bt-elem">
+            <div class="pomodoro elem" id="0">
+              <h2>Pomodoro</h2>
+              <div class="pomo-timer">
+                <h1 class="num">
+                  <span id="m">00</span>:<span id="s">00</span>
+                </h1>
+              </div>
+              <button id="0" class="redirect">
+                <h5>view</h5>
+                <i class="ri-arrow-right-up-line"></i>
+              </button>
+            </div>
+
+            <div class="day-planner elem" id="1">
+              <h2>Day Planner</h2>
+              <div class="day-planer-content"></div>
+
+              <button id="2" class="redirect">
+                <h5>view</h5>
+                <i class="ri-arrow-right-up-line"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="bottom-elem">
+          <div class="todo elem" id="2">
+            <h2>To-do list</h2>
+            <div class="todo-content"></div>
+            <button id="3" class="redirect">
+              <h5>view</h5>
+              <i class="ri-arrow-right-up-line"></i>
+            </button>
+          </div>
+
+          <div class="motivation elem hori" id="3">
+            <div class="quote-container">
+              <h3 class="gradient-text">
+                "I will either find a way or make one. Do not tell me what can
+                not be done. Only cowards speak of losses."
               </h3>
-              <h1 class="num"></h1>
             </div>
-            <div class="details-wrap">
-              <h4>Precipitation: <span class="num preci">Offline</span></h4>
-              <h4>Humidity: <span class="num humidity">Offline</span></h4>
-              <h4>Wind: <span class="num wind">Offline</span></h4>
-            </div>
+            <button id="4" class="redirect">
+              <h5>view</h5>
+              <i class="ri-arrow-right-up-line"></i>
+            </button>
           </div>
-        </div>
-
-        <div class="pomodoro elem" id="0">
-          <h2>Pomodoro</h2>
-          <div class="pomo-timer">
-            <h1 class="num">
-              <span id="m">00</span>:<span id="s">00</span>
-            </h1>
-          </div>
-          <button id="0" class="redirect">
-            <h5>view</h5>
-            <i class="ri-arrow-right-up-line"></i>
-          </button>
-        </div>
-
-        <div class="day-planner elem" id="1">
-          <h2>Day Planner</h2>
-          <div class="day-planer-content"></div>
-
-          <button id="2" class="redirect">
-            <h5>view</h5>
-            <i class="ri-arrow-right-up-line"></i>
-          </button>
-        </div>
-
-        <div class="todo elem" id="2">
-          <h2>To-do list</h2>
-          <div class="todo-content"></div>
-          <button id="3" class="redirect">
-            <h5>view</h5>
-            <i class="ri-arrow-right-up-line"></i>
-          </button>
-        </div>
-
-        <div class="music elem" id="3">
-          <h2>Focusing Musics</h2>
-          <button id="4" class="redirect">
-            <h5>view</h5>
-            <i class="ri-arrow-right-up-line"></i>
-          </button>
-        </div>
-
-        <div class="motivation elem hori" id="4">
-          <div class="quote-container">
-            <h3 class="gradient-text">
-              "I will either find a way or make one.
-              Do not tell me what can not be done.
-              Only cowards speak of losses."
-            </h3>
-          </div>
-          <button id="4" class="redirect">
-            <h5>view</h5>
-            <i class="ri-arrow-right-up-line"></i>
-          </button>
         </div>
       </section>
 
@@ -153,17 +150,10 @@
         </div>
       </section>
 
-      <section class="pages p-musics">
-        <div class="heading">
-          <h2>Focusing Musics</h2>
-          <button class="close" id="3">close</button>
-        </div>
-      </section>
-
       <section class="pages p-motivation">
         <div class="heading">
           <h2>Motivation</h2>
-          <button class="close" id="4">close</button>
+          <button class="close" id="3">close</button>
         </div>
         <div class="moti-content">
           <svg

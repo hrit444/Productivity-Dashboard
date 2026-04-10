@@ -45,28 +45,22 @@ main {
   font-family: Anek;
 }
 
-section.dashboard-holder {
+.dashboard-holder {
   height: 100%;
   width: 100%;
-  // background-color: #e6e6fa;
   background: linear-gradient(135deg, #ffc09b, #eb8caa, #dcb7ff);
-  display: grid;
   position: absolute;
-  overflow: hidden;
   padding: 2vw;
+  display: flex;
+  flex-direction: column;
   gap: 1.3vw;
-  grid-template-areas:
-    "c c c c pd pd d d"
-    "c c c c pd pd d d"
-    "t t g g pd pd d d"
-    "t t g g m m m m"
-    "t t g g m m m m";
 
   .elem {
     border-radius: 20px;
     position: relative;
     padding: 1.5vw;
     width: 23vw;
+    max-height: 50vh;
 
     .redirect {
       position: absolute;
@@ -94,6 +88,23 @@ section.dashboard-holder {
     }
   }
 
+  .top-elem {
+    height: 50%;
+    display: flex;
+    gap: 1.3vw;
+
+    .top-bt-elem {
+      display: flex;
+      gap: 1.3vw;
+    }
+  }
+
+  .bottom-elem {
+    height: 50%;
+    display: flex;
+    gap: 1.3vw;
+  }
+
   .hori {
     width: 48vw;
 
@@ -104,7 +115,6 @@ section.dashboard-holder {
   }
 
   .clock-weather {
-    grid-area: c;
     background-image: url("https://images.unsplash.com/photo-1617634795446-b58c985ec639?q=80&w=1036&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
     background-size: cover;
     background-position: center;
@@ -113,9 +123,12 @@ section.dashboard-holder {
     display: flex;
     gap: 6.5vw;
     padding: 2vw 3vw;
-    height: 23vw;
-    text-shadow: 1px 1px 0 #444, 1px 1px 0 #444, 1px 1px 0 #444;
-    width: 48vw;
+    height: 100%;
+    text-shadow:
+      1px 1px 0 #444,
+      1px 1px 0 #444,
+      1px 1px 0 #444;
+    width: 50%;
 
     .clock {
       height: 100%;
@@ -217,7 +230,8 @@ section.dashboard-holder {
   }
 
   .pomodoro {
-    grid-area: pd;
+    width: 50%;
+    height: 100%;
     background: linear-gradient(to bottom, #162532, #666e76);
     display: flex;
     flex-direction: column;
@@ -256,7 +270,8 @@ section.dashboard-holder {
   }
 
   .day-planner {
-    grid-area: d;
+    width: 50%;
+    height: 100%;
     background: linear-gradient(to bottom, #cc865e, #ffaf8a);
     overflow: hidden;
 
@@ -333,8 +348,8 @@ section.dashboard-holder {
   }
 
   .todo {
-    grid-area: t;
-    min-height: 29vw;
+    height: 100%;
+    width: 25%;
     background: linear-gradient(to bottom, #2357ff, #a0d1eb);
 
     h2 {
@@ -389,47 +404,22 @@ section.dashboard-holder {
     }
   }
 
-  .music {
-    grid-area: g;
-    background: linear-gradient(to bottom, #ff5058, #fc8f94);
-    height: 51vh;
-
-    h2 {
-      text-align: center;
-      font-size: 2vw;
-      font-weight: 400;
-      text-transform: capitalize;
-    }
-
-    .redirect {
-      h5 {
-        color: #fb8187;
-      }
-
-      i {
-        color: #fb8187;
-      }
-    }
-  }
-
   .motivation {
-    grid-area: m;
+    height: 100%;
+    width: 75%;
     background: linear-gradient(to right, #ffb404, #f8dd70);
-    min-height: 23vw;
-
     display: flex;
     justify-content: space-between;
     align-items: center;
-    min-height: 18vw;
 
     .quote-container {
       height: 100%;
-      width: 60%;
+      width: 85%;
       display: flex;
       align-items: center;
 
       .gradient-text {
-        font-size: 2vw;
+        font-size: 3.2vw;
         text-shadow: 1.3px 0.5px 0 orange;
         font-family: Montserrat;
         color: white;
@@ -858,20 +848,36 @@ section.pages {
 }
 
 @media (max-width: 600px) {
-  section.dashboard-holder {
-    height: 100%;
-    width: 100%;
+  .dashboard-holder {
     overflow-y: scroll;
-    display: flex;
-    flex-direction: column;
     padding: 4vw;
     gap: 4vw;
+
+    .top-elem {
+      height: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 4vw;
+
+      .top-bt-elem {
+        flex-direction: column;
+        gap: 4vw;
+      }
+    }
+
+    .bottom-elem {
+      display: flex;
+      height: auto;
+      flex-direction: column;
+      gap: 4vw;
+    }
 
     .elem {
       border-radius: 10px;
       position: relative;
       padding: 1.5vw;
       width: 100%;
+      height: auto;
 
       .redirect {
         bottom: 5%;
@@ -990,6 +996,7 @@ section.pages {
     }
 
     .pomodoro {
+      width: 100%;
       padding: 6vw;
 
       h2 {
@@ -1016,6 +1023,7 @@ section.pages {
     }
 
     .day-planner {
+      width: 100%;
       min-height: 100vw;
       padding: 6vw;
       padding-bottom: 10vw;
@@ -1076,6 +1084,7 @@ section.pages {
     }
 
     .todo {
+      width: 100%;
       min-height: 100vw;
       padding: 6vw;
       padding-bottom: 10vw;
@@ -1117,29 +1126,6 @@ section.pages {
 
         i {
           color: #5386f6;
-        }
-      }
-    }
-
-    .music {
-      min-height: 100vw;
-      padding: 6vw;
-      padding-bottom: 10vw;
-
-      h2 {
-        font-size: 8vw;
-        font-weight: 600;
-        text-transform: uppercase;
-        margin-bottom: 4vw;
-      }
-
-      .redirect {
-        h5 {
-          color: #fb8187;
-        }
-
-        i {
-          color: #fb8187;
         }
       }
     }
@@ -1374,7 +1360,7 @@ section.pages {
         .pomo-timer {
           h1 {
             font-size: 25vw;
-            
+
             span {
               font-size: 32vw;
               font-weight: 600;
@@ -1397,3 +1383,4 @@ section.pages {
     }
   }
 }
+

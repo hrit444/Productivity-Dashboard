@@ -414,3 +414,4 @@ function pomodoroTimer() {
 }
 
 pomodoroTimer();
+alert("NOTE: Only desktop and mobile version is available for this project. Tablet version is currently under development and will be added soon !");

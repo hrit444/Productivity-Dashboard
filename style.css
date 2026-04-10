@@ -41,24 +41,24 @@ main {
   font-family: Anek;
 }
 
-section.dashboard-holder {
+.dashboard-holder {
   height: 100%;
   width: 100%;
   background: linear-gradient(135deg, #ffc09b, #eb8caa, #dcb7ff);
-  display: grid;
   position: absolute;
-  overflow: hidden;
   padding: 2vw;
+  display: flex;
+  flex-direction: column;
   gap: 1.3vw;
-  grid-template-areas: "c c c c pd pd d d" "c c c c pd pd d d" "t t g g pd pd d d" "t t g g m m m m" "t t g g m m m m";
 }
-section.dashboard-holder .elem {
+.dashboard-holder .elem {
   border-radius: 20px;
   position: relative;
   padding: 1.5vw;
   width: 23vw;
+  max-height: 50vh;
 }
-section.dashboard-holder .elem .redirect {
+.dashboard-holder .elem .redirect {
   position: absolute;
   bottom: 5%;
   right: 5%;
@@ -69,26 +69,39 @@ section.dashboard-holder .elem .redirect {
   align-items: center;
   justify-content: space-between;
 }
-section.dashboard-holder .elem .redirect h5 {
+.dashboard-holder .elem .redirect h5 {
   font-size: 1.3vw;
   color: #5386f6;
   font-weight: 400;
 }
-section.dashboard-holder .elem .redirect i {
+.dashboard-holder .elem .redirect i {
   font-size: 1.5vw;
   padding: 0;
   font-weight: 400;
   color: #5386f6;
 }
-section.dashboard-holder .hori {
+.dashboard-holder .top-elem {
+  height: 50%;
+  display: flex;
+  gap: 1.3vw;
+}
+.dashboard-holder .top-elem .top-bt-elem {
+  display: flex;
+  gap: 1.3vw;
+}
+.dashboard-holder .bottom-elem {
+  height: 50%;
+  display: flex;
+  gap: 1.3vw;
+}
+.dashboard-holder .hori {
   width: 48vw;
 }
-section.dashboard-holder .hori .redirect {
+.dashboard-holder .hori .redirect {
   bottom: 5%;
   right: 1.5%;
 }
-section.dashboard-holder .clock-weather {
-  grid-area: c;
+.dashboard-holder .clock-weather {
   background-image: url("https://images.unsplash.com/photo-1617634795446-b58c985ec639?q=80&w=1036&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
   background-size: cover;
   background-position: center;
@@ -97,128 +110,130 @@ section.dashboard-holder .clock-weather {
   display: flex;
   gap: 6.5vw;
   padding: 2vw 3vw;
-  height: 23vw;
+  height: 100%;
   text-shadow: 1px 1px 0 #444, 1px 1px 0 #444, 1px 1px 0 #444;
-  width: 48vw;
+  width: 50%;
 }
-section.dashboard-holder .clock-weather .clock {
+.dashboard-holder .clock-weather .clock {
   height: 100%;
   display: flex;
   flex-direction: column;
   gap: 2vw;
 }
-section.dashboard-holder .clock-weather .clock .location {
+.dashboard-holder .clock-weather .clock .location {
   display: flex;
   font-size: 1.3vw;
   align-items: baseline;
   gap: 0.3vw;
 }
-section.dashboard-holder .clock-weather .clock .location i {
+.dashboard-holder .clock-weather .clock .location i {
   font-size: 1.5vw;
 }
-section.dashboard-holder .clock-weather .clock .location h4 span {
+.dashboard-holder .clock-weather .clock .location h4 span {
   font-size: 1.1vw;
   text-transform: uppercase;
 }
-section.dashboard-holder .clock-weather .clock .time {
+.dashboard-holder .clock-weather .clock .time {
   height: -moz-fit-content;
   height: fit-content;
   align-items: baseline;
   display: flex;
   height: fit-content;
 }
-section.dashboard-holder .clock-weather .clock .time h1 {
+.dashboard-holder .clock-weather .clock .time h1 {
   font-size: 9vw;
   line-height: 3vw;
   display: flex;
   margin-top: 7.55vw;
 }
-section.dashboard-holder .clock-weather .clock .time .meridian {
+.dashboard-holder .clock-weather .clock .time .meridian {
   font-size: 2vw;
   font-weight: 400;
   margin-top: 2vw;
 }
-section.dashboard-holder .clock-weather .clock #date h4 {
+.dashboard-holder .clock-weather .clock #date h4 {
   font-size: 1.3vw;
   line-height: 1vw;
   font-weight: 400;
   text-transform: uppercase;
 }
-section.dashboard-holder .clock-weather .weather {
+.dashboard-holder .clock-weather .weather {
   height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
 }
-section.dashboard-holder .clock-weather .weather .degree-wrap h3 {
+.dashboard-holder .clock-weather .weather .degree-wrap h3 {
   display: flex;
   align-items: baseline;
   gap: 0.5vw;
 }
-section.dashboard-holder .clock-weather .weather .degree-wrap h3 .cloud {
+.dashboard-holder .clock-weather .weather .degree-wrap h3 .cloud {
   color: white;
 }
-section.dashboard-holder .clock-weather .weather .degree-wrap h1 {
+.dashboard-holder .clock-weather .weather .degree-wrap h1 {
   font-size: 4vw;
   display: flex;
 }
-section.dashboard-holder .clock-weather .weather .degree-wrap h1 i {
+.dashboard-holder .clock-weather .weather .degree-wrap h1 i {
   font-size: 1.3vw;
 }
-section.dashboard-holder .clock-weather .weather .details-wrap .num {
+.dashboard-holder .clock-weather .weather .details-wrap .num {
   line-height: 1;
 }
-section.dashboard-holder .clock-weather .redirect h5 {
+.dashboard-holder .clock-weather .redirect h5 {
   color: #45b0a3;
 }
-section.dashboard-holder .clock-weather .redirect i {
+.dashboard-holder .clock-weather .redirect i {
   color: #45b0a3;
 }
-section.dashboard-holder .pomodoro {
-  grid-area: pd;
+.dashboard-holder .pomodoro {
+  width: 50%;
+  height: 100%;
   background: linear-gradient(to bottom, #162532, #666e76);
   display: flex;
   flex-direction: column;
 }
-section.dashboard-holder .pomodoro h2 {
+.dashboard-holder .pomodoro h2 {
   height: -moz-fit-content;
   height: fit-content;
   font-size: 2vw;
   text-align: center;
   margin: 0;
 }
-section.dashboard-holder .pomodoro .pomo-timer {
+.dashboard-holder .pomodoro .pomo-timer {
   flex: 1;
   display: flex;
   align-items: center;
   justify-content: center;
 }
-section.dashboard-holder .pomodoro .pomo-timer h1 {
+.dashboard-holder .pomodoro .pomo-timer h1 {
   display: flex;
   align-items: center;
   justify-content: center;
   font-size: 7.5vw;
   margin-bottom: 5vw;
 }
-section.dashboard-holder .pomodoro .redirect h5 {
+.dashboard-holder .pomodoro .redirect h5 {
   color: #162432;
 }
-section.dashboard-holder .pomodoro .redirect i {
+.dashboard-holder .pomodoro .redirect i {
   color: #162432;
 }
-section.dashboard-holder .day-planner {
-  grid-area: d;
+.dashboard-holder .day-planner {
+  width: 50%;
+  height: 100%;
   background: linear-gradient(to bottom, #cc865e, #ffaf8a);
   overflow: hidden;
 }
-section.dashboard-holder .day-planner h2 {
+.dashboard-holder .day-planner h2 {
   text-align: center;
   font-size: 2vw;
   font-weight: 400;
   text-transform: capitalize;
   margin-bottom: 1.2vw;
 }
-section.dashboard-holder .day-planner .day-planer-content {
+.dashboard-holder .day-planner .day-planer-content {
   height: 90%;
   width: 100%;
   padding: 1vw;
@@ -227,7 +242,7 @@ section.dashboard-holder .day-planner .day-planer-content {
   gap: 1vw;
   overflow: scroll;
 }
-section.dashboard-holder .day-planner .day-planer-content .plans {
+.dashboard-holder .day-planner .day-planer-content .plans {
   height: -moz-fit-content;
   height: fit-content;
   width: 100%;
@@ -237,50 +252,50 @@ section.dashboard-holder .day-planner .day-planer-content .plans {
   border-radius: 15px;
   gap: 1vw;
 }
-section.dashboard-holder .day-planner .day-planer-content .plans .bar {
+.dashboard-holder .day-planner .day-planer-content .plans .bar {
   width: 3px;
   background-color: #cc865e;
   border-radius: 50px;
 }
-section.dashboard-holder .day-planner .day-planer-content .plans .content .timer {
+.dashboard-holder .day-planner .day-planer-content .plans .content .timer {
   display: flex;
   align-items: center;
   gap: 0.3vw;
 }
-section.dashboard-holder .day-planner .day-planer-content .plans .content .timer .dotted {
+.dashboard-holder .day-planner .day-planer-content .plans .content .timer .dotted {
   display: none;
 }
-section.dashboard-holder .day-planner .day-planer-content .plans .content .timer .straight {
+.dashboard-holder .day-planner .day-planer-content .plans .content .timer .straight {
   height: 1.5px;
   width: 0.5vw;
   background-color: #fff;
 }
-section.dashboard-holder .day-planner .day-planer-content .plans .content .timer h5 {
+.dashboard-holder .day-planner .day-planer-content .plans .content .timer h5 {
   font-weight: 400;
 }
-section.dashboard-holder .day-planner .day-planer-content .plans .content h4 {
+.dashboard-holder .day-planner .day-planer-content .plans .content h4 {
   font-size: 1.8vw;
   font-weight: 400;
 }
-section.dashboard-holder .day-planner .redirect h5 {
+.dashboard-holder .day-planner .redirect h5 {
   color: #cc865e;
 }
-section.dashboard-holder .day-planner .redirect i {
+.dashboard-holder .day-planner .redirect i {
   color: #cc865e;
 }
-section.dashboard-holder .todo {
-  grid-area: t;
-  min-height: 29vw;
+.dashboard-holder .todo {
+  height: 100%;
+  width: 25%;
   background: linear-gradient(to bottom, #2357ff, #a0d1eb);
 }
-section.dashboard-holder .todo h2 {
+.dashboard-holder .todo h2 {
   text-align: center;
   font-size: 2vw;
   font-weight: 400;
   text-transform: capitalize;
   margin-bottom: 1.2vw;
 }
-section.dashboard-holder .todo .todo-content {
+.dashboard-holder .todo .todo-content {
   height: 90%;
   width: 100%;
   padding: 1vw;
@@ -289,7 +304,7 @@ section.dashboard-holder .todo .todo-content {
   gap: 0.5vw;
   overflow: scroll;
 }
-section.dashboard-holder .todo .todo-content .task-list {
+.dashboard-holder .todo .todo-content .task-list {
   display: flex;
   align-items: center;
   gap: 1vw;
@@ -298,65 +313,47 @@ section.dashboard-holder .todo .todo-content .task-list {
   border-radius: 10px;
   padding: 0.8vw;
 }
-section.dashboard-holder .todo .todo-content .task-list .complete {
+.dashboard-holder .todo .todo-content .task-list .complete {
   height: 1.2vw;
   width: 1.2vw;
   border-radius: 50%;
   background-color: transparent;
   border: 2px solid white;
 }
-section.dashboard-holder .todo .todo-content .task-list h4 {
+.dashboard-holder .todo .todo-content .task-list h4 {
   font-size: 1.3vw;
   font-weight: 400;
 }
-section.dashboard-holder .todo .redirect h5 {
+.dashboard-holder .todo .redirect h5 {
   color: #5386f6;
 }
-section.dashboard-holder .todo .redirect i {
+.dashboard-holder .todo .redirect i {
   color: #5386f6;
 }
-section.dashboard-holder .music {
-  grid-area: g;
-  background: linear-gradient(to bottom, #ff5058, #fc8f94);
-  height: 51vh;
-}
-section.dashboard-holder .music h2 {
-  text-align: center;
-  font-size: 2vw;
-  font-weight: 400;
-  text-transform: capitalize;
-}
-section.dashboard-holder .music .redirect h5 {
-  color: #fb8187;
-}
-section.dashboard-holder .music .redirect i {
-  color: #fb8187;
-}
-section.dashboard-holder .motivation {
-  grid-area: m;
+.dashboard-holder .motivation {
+  height: 100%;
+  width: 75%;
   background: linear-gradient(to right, #ffb404, #f8dd70);
-  min-height: 23vw;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  min-height: 18vw;
 }
-section.dashboard-holder .motivation .quote-container {
+.dashboard-holder .motivation .quote-container {
   height: 100%;
-  width: 60%;
+  width: 85%;
   display: flex;
   align-items: center;
 }
-section.dashboard-holder .motivation .quote-container .gradient-text {
-  font-size: 2vw;
+.dashboard-holder .motivation .quote-container .gradient-text {
+  font-size: 3.2vw;
   text-shadow: 1.3px 0.5px 0 orange;
   font-family: Montserrat;
   color: white;
 }
-section.dashboard-holder .motivation .redirect h5 {
+.dashboard-holder .motivation .redirect h5 {
   color: #ffb404;
 }
-section.dashboard-holder .motivation .redirect i {
+.dashboard-holder .motivation .redirect i {
   color: #ffb404;
 }
 
@@ -731,22 +728,35 @@ section.pages .heading button {
 }
 
 @media (max-width: 600px) {
-  section.dashboard-holder {
-    height: 100%;
-    width: 100%;
+  .dashboard-holder {
     overflow-y: scroll;
-    display: flex;
-    flex-direction: column;
     padding: 4vw;
     gap: 4vw;
   }
-  section.dashboard-holder .elem {
+  .dashboard-holder .top-elem {
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 4vw;
+  }
+  .dashboard-holder .top-elem .top-bt-elem {
+    flex-direction: column;
+    gap: 4vw;
+  }
+  .dashboard-holder .bottom-elem {
+    display: flex;
+    height: auto;
+    flex-direction: column;
+    gap: 4vw;
+  }
+  .dashboard-holder .elem {
     border-radius: 10px;
     position: relative;
     padding: 1.5vw;
     width: 100%;
+    height: auto;
   }
-  section.dashboard-holder .elem .redirect {
+  .dashboard-holder .elem .redirect {
     bottom: 5%;
     right: 5%;
     display: flex;
@@ -756,20 +766,20 @@ section.pages .heading button {
     align-items: center;
     justify-content: space-between;
   }
-  section.dashboard-holder .elem .redirect h5 {
+  .dashboard-holder .elem .redirect h5 {
     display: none;
   }
-  section.dashboard-holder .elem .redirect i {
+  .dashboard-holder .elem .redirect i {
     font-size: 8vw;
   }
-  section.dashboard-holder .hori {
+  .dashboard-holder .hori {
     width: 100vw;
   }
-  section.dashboard-holder .hori .redirect {
+  .dashboard-holder .hori .redirect {
     bottom: 5%;
     right: 1.5%;
   }
-  section.dashboard-holder .clock-weather {
+  .dashboard-holder .clock-weather {
     display: flex;
     justify-content: space-between;
     padding: 8vw 6vw;
@@ -778,108 +788,110 @@ section.pages .heading button {
     display: flex;
     flex-direction: column;
   }
-  section.dashboard-holder .clock-weather .clock {
+  .dashboard-holder .clock-weather .clock {
     height: 100%;
     display: flex;
     flex-direction: column;
     gap: 2vw;
   }
-  section.dashboard-holder .clock-weather .clock .location {
+  .dashboard-holder .clock-weather .clock .location {
     font-size: 5vw;
     gap: 0.3vw;
   }
-  section.dashboard-holder .clock-weather .clock .location i {
+  .dashboard-holder .clock-weather .clock .location i {
     font-size: 5vw;
   }
-  section.dashboard-holder .clock-weather .clock .location h4 span {
+  .dashboard-holder .clock-weather .clock .location h4 span {
     font-size: 4vw;
     text-transform: uppercase;
   }
-  section.dashboard-holder .clock-weather .clock .time h1 {
+  .dashboard-holder .clock-weather .clock .time h1 {
     font-size: 16vw;
     margin-top: 15vw;
   }
-  section.dashboard-holder .clock-weather .clock .time .meridian {
+  .dashboard-holder .clock-weather .clock .time .meridian {
     font-size: 4vw;
     font-weight: 600;
   }
-  section.dashboard-holder .clock-weather .clock #date h4 {
+  .dashboard-holder .clock-weather .clock #date h4 {
     font-size: 3.5vw;
     line-height: 2;
     font-weight: 600;
   }
-  section.dashboard-holder .clock-weather .weather {
+  .dashboard-holder .clock-weather .weather {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
   }
-  section.dashboard-holder .clock-weather .weather .degree-wrap {
+  .dashboard-holder .clock-weather .weather .degree-wrap {
     width: -moz-fit-content;
     width: fit-content;
   }
-  section.dashboard-holder .clock-weather .weather .degree-wrap h3 {
+  .dashboard-holder .clock-weather .weather .degree-wrap h3 {
     gap: 1vw;
     font-size: 5vw;
   }
-  section.dashboard-holder .clock-weather .weather .degree-wrap h1 {
+  .dashboard-holder .clock-weather .weather .degree-wrap h1 {
     font-size: 5.5vw;
   }
-  section.dashboard-holder .clock-weather .weather .degree-wrap h1 i {
+  .dashboard-holder .clock-weather .weather .degree-wrap h1 i {
     font-size: 3vw;
   }
-  section.dashboard-holder .clock-weather .weather .details-wrap {
+  .dashboard-holder .clock-weather .weather .details-wrap {
     margin-top: 3vw;
   }
-  section.dashboard-holder .clock-weather .weather .details-wrap h4 {
+  .dashboard-holder .clock-weather .weather .details-wrap h4 {
     font-size: 4vw;
   }
-  section.dashboard-holder .clock-weather .weather .details-wrap .num {
+  .dashboard-holder .clock-weather .weather .details-wrap .num {
     line-height: 1.3;
   }
-  section.dashboard-holder .pomodoro {
+  .dashboard-holder .pomodoro {
+    width: 100%;
     padding: 6vw;
   }
-  section.dashboard-holder .pomodoro h2 {
+  .dashboard-holder .pomodoro h2 {
     font-size: 7vw;
     text-transform: uppercase;
   }
-  section.dashboard-holder .pomodoro .pomo-timer h1 {
+  .dashboard-holder .pomodoro .pomo-timer h1 {
     margin: 10vw;
     font-size: 25vw;
   }
-  section.dashboard-holder .pomodoro .redirect h5 {
+  .dashboard-holder .pomodoro .redirect h5 {
     color: #162432;
   }
-  section.dashboard-holder .pomodoro .redirect i {
+  .dashboard-holder .pomodoro .redirect i {
     color: #162432;
   }
-  section.dashboard-holder .day-planner {
+  .dashboard-holder .day-planner {
+    width: 100%;
     min-height: 100vw;
     padding: 6vw;
     padding-bottom: 10vw;
   }
-  section.dashboard-holder .day-planner h2 {
+  .dashboard-holder .day-planner h2 {
     font-size: 8vw;
     text-transform: uppercase;
     font-weight: 600;
     margin-bottom: 4vw;
   }
-  section.dashboard-holder .day-planner .day-planer-content {
+  .dashboard-holder .day-planner .day-planer-content {
     padding: 1vw;
     gap: 3vw;
     overflow: scroll;
   }
-  section.dashboard-holder .day-planner .day-planer-content .plans {
+  .dashboard-holder .day-planner .day-planer-content .plans {
     height: -moz-fit-content;
     height: fit-content;
     padding: 3vw;
     border-radius: 10px;
     gap: 3vw;
   }
-  section.dashboard-holder .day-planner .day-planer-content .plans .bar {
+  .dashboard-holder .day-planner .day-planer-content .plans .bar {
     width: 1vw;
   }
-  section.dashboard-holder .day-planner .day-planer-content .plans .content .timer {
+  .dashboard-holder .day-planner .day-planer-content .plans .content .timer {
     display: flex;
     align-items: center;
     gap: 0.3vw;
@@ -887,88 +899,72 @@ section.pages .heading button {
     font-weight: 600;
     margin-bottom: 1.5vw;
   }
-  section.dashboard-holder .day-planner .day-planer-content .plans .content .timer h5 {
+  .dashboard-holder .day-planner .day-planer-content .plans .content .timer h5 {
     font-weight: 400;
   }
-  section.dashboard-holder .day-planner .day-planer-content .plans .content h4 {
+  .dashboard-holder .day-planner .day-planer-content .plans .content h4 {
     font-size: 5.6vw;
     font-weight: 400;
   }
-  section.dashboard-holder .day-planner .redirect h5 {
+  .dashboard-holder .day-planner .redirect h5 {
     color: #cc865e;
   }
-  section.dashboard-holder .day-planner .redirect i {
+  .dashboard-holder .day-planner .redirect i {
     color: #cc865e;
   }
-  section.dashboard-holder .todo {
+  .dashboard-holder .todo {
+    width: 100%;
     min-height: 100vw;
     padding: 6vw;
     padding-bottom: 10vw;
   }
-  section.dashboard-holder .todo h2 {
+  .dashboard-holder .todo h2 {
     font-size: 8vw;
     font-weight: 600;
     text-transform: uppercase;
     margin-bottom: 4vw;
   }
-  section.dashboard-holder .todo .todo-content {
+  .dashboard-holder .todo .todo-content {
     gap: 3vw;
     overflow: scroll;
   }
-  section.dashboard-holder .todo .todo-content .task-list {
+  .dashboard-holder .todo .todo-content .task-list {
     gap: 3vw;
     color: #fff;
     background-color: #96aefa;
     border-radius: 10px;
     padding: 2vw 4vw;
   }
-  section.dashboard-holder .todo .todo-content .task-list .complete {
+  .dashboard-holder .todo .todo-content .task-list .complete {
     height: 4vw;
     width: 4vw;
   }
-  section.dashboard-holder .todo .todo-content .task-list h4 {
+  .dashboard-holder .todo .todo-content .task-list h4 {
     font-size: 5.6vw;
     font-weight: 400;
   }
-  section.dashboard-holder .todo .redirect h5 {
+  .dashboard-holder .todo .redirect h5 {
     color: #5386f6;
   }
-  section.dashboard-holder .todo .redirect i {
+  .dashboard-holder .todo .redirect i {
     color: #5386f6;
   }
-  section.dashboard-holder .music {
-    min-height: 100vw;
-    padding: 6vw;
-    padding-bottom: 10vw;
-  }
-  section.dashboard-holder .music h2 {
-    font-size: 8vw;
-    font-weight: 600;
-    text-transform: uppercase;
-    margin-bottom: 4vw;
-  }
-  section.dashboard-holder .music .redirect h5 {
-    color: #fb8187;
-  }
-  section.dashboard-holder .music .redirect i {
-    color: #fb8187;
-  }
-  section.dashboard-holder .motivation {
+  .dashboard-holder .motivation {
     min-height: 100vw;
     width: 100%;
     padding: 6vw;
   }
-  section.dashboard-holder .motivation .quote-container {
+  .dashboard-holder .motivation .quote-container {
     height: 100%;
     width: 100%;
   }
-  section.dashboard-holder .motivation .quote-container .gradient-text {
+  .dashboard-holder .motivation .quote-container .gradient-text {
     font-size: 6.7vw;
   }
-  section.dashboard-holder .motivation .redirect h5 {
+  .dashboard-holder .motivation .redirect h5 {
     color: #ffb404;
   }
-  section.dashboard-holder .motivation .redirect i {
+  .dashboard-holder .motivation .redirect i {
     color: #ffb404;
   }
   section.pages {
